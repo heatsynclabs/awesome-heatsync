@@ -2,6 +2,8 @@
 
 A curated list of awesome projects, startups, organizations, and things that were inspired or made by HeatSync Labs members.
 
+To edit or add to this page navigate to https://github.com/heatsynclabs/awesome-heatsync and edit the README.md
+
 > [HeatSync Labs](https://www.heatsynclabs.org/) is a community-driven 501(c)(3) nonprofit hackerspace in Mesa, Arizona. We empower engineers, artists, and inventors to push the limits of technology beyond its intended use.
 
 **This list is not exhaustive!** If something is missing or should be added, please [contribute](#contributing).
