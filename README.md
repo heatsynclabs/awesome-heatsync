@@ -47,10 +47,10 @@ Companies and consultancies that were born out of or incubated at HeatSync Labs.
 
 ## Organizations & Communities
 
-Organizations and community initiatives started or led by HeatSync members.
+Organizations and community initiatives involving, started or led by HeatSync members.
 
 - **[AIoT DevFest](https://www.aiotdevfest.org/)** - AI and IoT developer conference with talks and hands-on workshops, started and organized by HeatSync Labs members
-- **[Southwest Maker Fest](https://www.southwestmakerfest.com/)** - Annual maker festival in Downtown Mesa celebrating creativity and the maker community. Members from HeatSync Labs were involved in its inception and organization.
+- **[Southwest Maker Fest](https://www.southwestmakerfest.com/)** - Annual maker festival in Downtown Mesa celebrating creativity and the maker community. Members from HeatSync Labs helped with organization and volunteered as part of a broad community effort in Downtown Mesa.
 - **[BikeMesa](https://bikemesa.org)** - Community cycling initiative by [Luis Montes](https://github.com/monteslu)
 - **[GDG Phoenix](https://gdg.community.dev/gdg-phoenix/)** - Google Developer Group Phoenix, run by [Sheldon McGee](https://github.com/tooshel)
 - **[AZ Haunters](https://www.facebook.com/AZHaunters/)** - Arizona haunters community, organized by [Jeff Sittler](https://github.com/mindblender)
